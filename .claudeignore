@@ -1,0 +1,4 @@
+# Exclude repository contents from Claude / Anthropic indexing & tooling
+*
+!LICENSE
+!README.md
